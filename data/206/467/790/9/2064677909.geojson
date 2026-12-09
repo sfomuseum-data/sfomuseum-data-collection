@@ -2,23 +2,26 @@
   "id": 2064677909,
   "type": "Feature",
   "properties": {
-    "date:cessation_lower": "1950-01-01",
-    "date:cessation_upper": "1959-12-31",
-    "date:inception_lower": "1950-01-01",
-    "date:inception_upper": "1959-12-31",
-    "edtf:cessation": "195X",
-    "edtf:inception": "195X",
+    "date:cessation_lower": "1946-01-01",
+    "date:cessation_upper": "1946-12-31",
+    "date:inception_lower": "1946-01-01",
+    "date:inception_upper": "1946-12-31",
+    "edtf:cessation": "1946",
+    "edtf:inception": "1946",
     "geom:area": 2.475047457570636e-7,
     "geom:bbox": "-122.386472,37.616105,-122.385834,37.616611",
     "geom:latitude": 37.61635747477365,
     "geom:longitude": -122.38615540108617,
+    "millsfield:aircraft_id": [
+      1159291095
+    ],
     "millsfield:airline_id": [
-      1159285393
+      1159286385
     ],
     "millsfield:category_id": 1511214235,
     "millsfield:collection_id": 1511214203,
     "millsfield:company_id": [
-      1159287531
+      1159293697
     ],
     "millsfield:images": [
       2064677915
@@ -37,9 +40,13 @@
     "mz:is_approximate": 1,
     "mz:is_current": 1,
     "sfomuseum:accession_number": "2026.108.001",
-    "sfomuseum:airline": "TWA (Trans World Airlines)",
+    "sfomuseum:aircraft": "Lockheed L-049 Constellation",
+    "sfomuseum:aircraft_id": [
+      791
+    ],
+    "sfomuseum:airline": "TWA (Transcontinental \u0026 Western Air)",
     "sfomuseum:airline_id": [
-      874
+      1344
     ],
     "sfomuseum:category": "Model Aircraft",
     "sfomuseum:classification_id": 11,
@@ -47,15 +54,15 @@
     "sfomuseum:continent": "North America",
     "sfomuseum:country": "United States",
     "sfomuseum:creditline": "Gift of Michael Rairden",
-    "sfomuseum:date": "1950s",
-    "sfomuseum:daterange_end": "1959-12-31",
-    "sfomuseum:daterange_start": "1950-01-01",
-    "sfomuseum:description": "Model airplane of TWA (Trans World Airlines) Lockheed L-1049G Constellation; white, red, and silver livery design, logotype and American flag on fuselage, aircraft registration number N___, 1:32 scale.",
+    "sfomuseum:date": "1946",
+    "sfomuseum:daterange_end": "1946-12-31",
+    "sfomuseum:daterange_start": "1946-01-01",
+    "sfomuseum:description": "Model airplane of TWA (Trans World Airlines) Lockheed L-049 Constellation; white, red, and silver livery design, logotype and American flag on fuselage, aircraft registration number NC 86518, 1:32 scale.",
     "sfomuseum:dimensions": "8 x 46 x 36 inches (20.3 x 116.8 x 91.4 cm)",
     "sfomuseum:medium": "metal, paint",
     "sfomuseum:object_id": 266155,
     "sfomuseum:placetype": "object",
-    "sfomuseum:publication": ": , 1950s.",
+    "sfomuseum:publication": ": , 1946.",
     "sfomuseum:registration_number": "N7101C",
     "sfomuseum:subcategory": "Model Airplane",
     "src:geom": "sfomuseum#undetermined",
@@ -73,7 +80,10 @@
     "wof:created": 1796285923,
     "wof:depicts": [
       1159285393,
-      1159287531
+      1159287531,
+      1159286385,
+      1159291095,
+      1159293697
     ],
     "wof:geomhash": "c281b9d9eefc83b5710e64b9d646067d",
     "wof:hierarchy": [
@@ -94,8 +104,8 @@
       }
     ],
     "wof:id": 2064677909,
-    "wof:lastmodified": 1796372356,
-    "wof:name": "model airplane: TWA (Trans World Airlines), Lockheed L-1049 Constellation",
+    "wof:lastmodified": 1796804244,
+    "wof:name": "model airplane: TWA (Trans World Airlines), Lockheed L-049 Constellation",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
     "wof:placetype_alt": [

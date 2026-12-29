@@ -10,9 +10,9 @@
     "edtf:date": "1975~",
     "edtf:inception": "1975~",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616357,-122.386155,37.616357",
-    "geom:latitude": 37.616357,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "millsfield:aircraft_id": [
       1159289873
@@ -63,7 +63,7 @@
     },
     "millsfield:images_texts": [
       "15 L\n+\n7",
-      "Beverages\nSherry\nManhattan\nMartini\nWhiskey Sour\nGin\nVodka\nScotch\nBourbon\nCanadian\nSelected Red or White Wines\nChampagne\nSelected Premium Beer\nCigarettes-Assorted Brands\nCocktails, Wines and Liquors $.50\nBeer \u0026 Cigarettes $.30\nChampagne (Split) $1.00\nMenu\nHors d'Oeuvre\nAPPETIZER\nBoeuf à la Bourguignonne\nBRAISED BEEF BURGUNDY\nWITH MUSHROOMS AND PEARL ONIONS\nOR\nSuprême de Chapon à la Hongroise\nBREAST OF CAPON IN CREAM SAUCE\nFLAVORED WITH PAPRIKA AND HERBS\nNouilles au beurre\nBUTTERED NOODLES\nSalade\nSALAD\nFromage\nCHEESE AND CRACKERS\nPâtisserie\nPASTRY\nCafé\nCOFFEE\nThé\nTEA\n0200•19/\n1995.35.64"
+      "Beverages\nSherry\nManhattan\nMartini\nWhiskey Sour\nGin\nVodka\nScotch\nBourbon\nCanadian\nSelected Red or White Wines\nChampagne\nSelected Premium Beer\nCigarettes-Assorted Brands\nCocktails, Wines and Liquors $.50\nBeer & Cigarettes $.30\nChampagne (Split) $1.00\nMenu\nHors d'Oeuvre\nAPPETIZER\nBoeuf à la Bourguignonne\nBRAISED BEEF BURGUNDY\nWITH MUSHROOMS AND PEARL ONIONS\nOR\nSuprême de Chapon à la Hongroise\nBREAST OF CAPON IN CREAM SAUCE\nFLAVORED WITH PAPRIKA AND HERBS\nNouilles au beurre\nBUTTERED NOODLES\nSalade\nSALAD\nFromage\nCHEESE AND CRACKERS\nPâtisserie\nPASTRY\nCafé\nCOFFEE\nThé\nTEA\n0200•19/\n1995.35.64"
     ],
     "millsfield:images_texts_ids": [
       1527844691,
@@ -112,11 +112,15 @@
       85633793,
       85922583,
       102087579,
-      1159160869,
-      85688637
+      85688637,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906661,
     "wof:depicts": [
       1159289873,
@@ -124,26 +128,25 @@
       1159286839,
       1159293593
     ],
-    "wof:geomhash": "30c8a918561c84bb2daa2b97fc7c5353",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
-        "concourse_id": 1159162825,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511907067,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511907067,
-        "region_id": 85688637,
-        "venue_id": 1511907067,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511907067,
-    "wof:lastmodified": 1787988175,
+    "wof:lastmodified": 1798577099,
     "wof:name": "menu: Pan American World Airways",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -156,10 +159,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616357,
-    -122.386155,
-    37.616357
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616357]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

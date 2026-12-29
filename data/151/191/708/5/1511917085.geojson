@@ -10,9 +10,9 @@
     "edtf:date": "1994",
     "edtf:inception": "1994",
     "geom:area": 0,
-    "geom:bbox": "-0.183008,51.144421,-0.183008,51.144421",
-    "geom:latitude": 51.144421,
-    "geom:longitude": -0.183008,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "isbn:number": "185310468X (pbk.), 9781853104688 (pbk.)",
     "iso:country": "",
     "millsfield:airport_id": [
@@ -61,56 +61,40 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      102556713,
-      102191581,
-      85633159,
-      1360698757,
-      101750321,
-      404227469,
-      1360698607
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
       "isbn:number": "185310468X (pbk.), 9781853104688 (pbk.)"
     },
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1618962242,
     "wof:depicts": [
       102556713
     ],
-    "wof:geomhash": "c72b42f76691c2af4a3ce2fd5eac3bd7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511917085,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511917085,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102556713,
-        "continent_id": 102191581,
-        "country_id": 85633159,
-        "county_id": 1360698757,
-        "custom_id": 1511917085,
-        "locality_id": 101750321,
-        "macroregion_id": 404227469,
-        "neighbourhood_id": -1,
-        "object_id": 1511917085,
-        "region_id": 1360698607
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511917085,
-    "wof:lastmodified": 1716579577,
+    "wof:lastmodified": 1798577102,
     "wof:name": "Gatwick Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -123,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -0.183008,
-    51.144421,
-    -0.183008,
-    51.144421
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[[-0.183008,51.144421]],"type":"MultiPoint"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

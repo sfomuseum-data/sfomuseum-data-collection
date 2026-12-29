@@ -10,9 +10,9 @@
     "edtf:date": "1972",
     "edtf:inception": "1972",
     "geom:area": 0,
-    "geom:bbox": "-122.370943,37.617990,-122.370943,37.617990",
-    "geom:latitude": 37.61799,
-    "geom:longitude": -122.370943,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:airline_id": [
       1159285141
@@ -77,7 +77,7 @@
       ]
     },
     "millsfield:images_texts": [
-      "SFO\nSFO\nAIRLINES, INC.\nSan Francisco Airport\nOakland Airport\nBerkeley\nMarin County\nSan Francisco\nOakland\nhelicopter airlines\ntime table\nFLIGHT GUIDE \u0026 SCHEDULE\nEFFECTIVE APRIL 30, 1972",
+      "SFO\nSFO\nAIRLINES, INC.\nSan Francisco Airport\nOakland Airport\nBerkeley\nMarin County\nSan Francisco\nOakland\nhelicopter airlines\ntime table\nFLIGHT GUIDE & SCHEDULE\nEFFECTIVE APRIL 30, 1972",
       "QUICKEST WAY 'ROUND THE BAY\n• Grandview\n• Vallejo\nSAN PABLO\n@ Benicia\nBAY\nSan Rafael\nCrockett\n•Rodeo\nPort Costa\n• Pinole\n• El Sobrante\n• San Pablo\n• Port Chicago\nPittsburg\n• Martinez\n• Concord\nRichmond\nPleasant Hill •\nEl Monte •\n• El Cerrito\n• Claytor\nMarin City\n7 MIN\n• Albany\nLafayette\n• Walnut Creek\nBerkel\nGrinde\nsausalito\n• Alamo\nOAKLAND\n• Moraga\n• Pinehurst\n• Diablo\n•Danville\nAlomedo\n• San Ramon\nFRANCISCO\nSAN\nOAKLAND\nINTL. AIRPORT\n• San Leandro\nDaly City •\n• Colma\nBrisbane \"\nMIN\nFRANCISCO\n• Dublin\n• Castro Valley\nSan Lorenzo\n• Hayward\n• Kussei\nCan lane\nRockaway/\nSan Bruno •\nLomita Park®\nBeach •\nMillbrae\nLindamar\nBurlingame •\nHillsborough •\nSan Matec •\n• Montara\n• Moss Beach\n• El Granada\nPleasanton\n• Mt. Eden\nSAN FRANCISCO\nINT'L. AIRPORT\n• Union City\nBAY\n• Alvarado\n• Niles\nSunol\n• Centerville\nIrvington •\n•Fremont\nNewark •\nBelmont •\nSan Carlos •\nRedwood City •\nWarm Springs\n• Half Moon Bay\n@ Purissima\nAtherton •\nMenlo Park •\n• Palo Alto\n• Woodside\nLos Altos •\nMountain View •\nSunnyvale\n• Alviso\n• Milpitas\n• Tunitas\nSanta Clara •\nSAN JOSE\n• San Gregorio\n• La Honda\n• Cupertino\n• Campbell\n• Saratoga\nPescadero\nCOPYRIGHT 1967 BY REUBEN H. DONNELLEY CORP.\n• Los Gatos\nSAN FRANCISCO AIRPORT\nPAN AM:\nShuttle bus between\nall concourses.\nInternational\nCarriers\nCO\nSouth\nTerminal\nFuture\nNorth Terminal:\nGare\nAir\nCal\nAiN\nWest\nDL\nNA\nNW\nCentral\nPSA Terminal"
     ],
     "millsfield:images_texts_ids": [
@@ -129,12 +129,14 @@
       85922583,
       102087579,
       85688637,
-      102085387,
       1159162825,
-      1159160869,
-      554784711
+      554784711,
+      1729828959
     ],
     "wof:breaches": [],
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1579906676,
     "wof:depicts": [
@@ -142,46 +144,25 @@
       1159285141,
       102527513
     ],
-    "wof:geomhash": "bf40c3bc435019ba74db5659992d9e04",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
         "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102085387,
-        "custom_id": 1511950611,
-        "object_id": 1511950611,
-        "region_id": 85688637
-      },
-      {
-        "building_id": -1,
-        "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511950611,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
-        "object_id": 1511950611,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102087579,
-        "custom_id": 1511950611,
-        "locality_id": 85922583,
         "object_id": 1511950611,
         "postalcode_id": 554784711,
         "region_id": 85688637
       }
     ],
     "wof:id": 1511950611,
-    "wof:lastmodified": 1787988187,
+    "wof:lastmodified": 1798577112,
     "wof:name": "timetable: SFO Helicopter Airlines",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -194,10 +175,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.370943,
-    37.61799,
-    -122.370943,
-    37.61799
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.370943,37.61799]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

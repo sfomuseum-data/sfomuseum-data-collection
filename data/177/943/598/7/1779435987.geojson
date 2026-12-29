@@ -9,9 +9,9 @@
     "edtf:cessation": "196X",
     "edtf:inception": "196X",
     "geom:area": 0,
-    "geom:bbox": "-77.118908,-12.019945,-77.118908,-12.019945",
-    "geom:latitude": -12.019945,
-    "geom:longitude": -77.118908,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159290417
@@ -125,14 +125,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102552431,
-      102191577,
-      85632521,
-      421187933,
-      85675817
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1652312582,
     "wof:depicts": [
       102552431,
@@ -140,37 +139,25 @@
       1159288567,
       1159284993
     ],
-    "wof:geomhash": "ed4f6680f1b516aea7a72d478883a6ae",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1779435987,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1779435987,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102552431,
-        "continent_id": 102191577,
-        "country_id": 85632521,
-        "county_id": 421187933,
-        "custom_id": 1779435987,
-        "locality_id": -1,
-        "neighbourhood_id": -1,
-        "object_id": 1779435987,
-        "region_id": 85675817
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1779435987,
-    "wof:lastmodified": 1787988207,
+    "wof:lastmodified": 1798577128,
     "wof:name": "poster: Panagra (Pan American-Grace Airways), Douglas DC-3",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -182,10 +169,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -77.118908,
-    -12.019945,
-    -77.118908,
-    -12.019945
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-77.118908,-12.019945]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

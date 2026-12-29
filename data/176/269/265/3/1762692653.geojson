@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "26.302401,-29.092699,26.302401,-29.092699",
-    "geom:latitude": -29.092699,
-    "geom:longitude": 26.302401,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159289777
@@ -150,14 +150,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102546655,
-      102191573,
-      85633813,
-      1108730539,
-      85688915
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641343732,
     "wof:depicts": [
       102546655,
@@ -167,35 +166,25 @@
       1159288307,
       1159285183
     ],
-    "wof:geomhash": "ccf3b37a4c8440d57a271bb9012c8f57",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762692653,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762692653,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102546655,
-        "continent_id": 102191573,
-        "country_id": 85633813,
-        "county_id": 1108730539,
-        "custom_id": 1762692653,
-        "object_id": 1762692653,
-        "region_id": 85688915
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762692653,
-    "wof:lastmodified": 1787988198,
+    "wof:lastmodified": 1798577120,
     "wof:name": "postcard: Bloemfontein Airport, South African Airways, Boeing 727-100",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -207,10 +196,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    26.302401,
-    -29.092699,
-    26.302401,
-    -29.092699
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[26.302401,-29.092699]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

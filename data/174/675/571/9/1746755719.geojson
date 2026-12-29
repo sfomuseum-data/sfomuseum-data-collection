@@ -9,9 +9,9 @@
     "edtf:cessation": "1997",
     "edtf:inception": "1997",
     "geom:area": 0,
-    "geom:bbox": "-122.370943,37.617990,-122.370943,37.617990",
-    "geom:latitude": 37.61799,
-    "geom:longitude": -122.370943,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "loc:named_authorities": [
       "n92079157",
@@ -59,7 +59,7 @@
     "sfomuseum:date_acquired": "1999-10-05",
     "sfomuseum:daterange_end": "1997-12-31",
     "sfomuseum:daterange_start": "1997-01-01",
-    "sfomuseum:description": "Interview conducted by Carol L. Osbourne on December 10, 1997.\r\rThis interview describes Captain Frederick Miller’s career as a co-pilot and pilot for Pan American World Airways from 1943 to 1974; ground school training and A \u0026 E (Airplane and Engineering) license; Civilian Pilot Training (CPT) instructor’s education; training military pilots at the Hawthorne School of Aeronautics; Pan American navigation and instrument training; flying the Consolidated PB2Y-3, Boeing 314, 377, and 707, Douglas DC-4 and DC-7; Pacific Division routes from San Francisco to Honolulu, Palmyra Atoll, Canton Island, Funafuti, Espiritu Santo, Brisbane, Auckland, Bangkok, Hong Kong, Calcutta, Manila, Tokyo, Korea, Saigon, and Fairbanks; his experiences during in-flight incident on Pan Am Flight 843 in 1965; experiences on flight from Calcutta that carried a large quantity of gold; encounters with Charles and Anne Lindbergh, Elizabeth Taylor and Richard Burton; describes Treasure Island in 1943; brief description of the move to the current location of San Francisco International Airport (SFO).",
+    "sfomuseum:description": "Interview conducted by Carol L. Osbourne on December 10, 1997.\r\rThis interview describes Captain Frederick Miller’s career as a co-pilot and pilot for Pan American World Airways from 1943 to 1974; ground school training and A & E (Airplane and Engineering) license; Civilian Pilot Training (CPT) instructor’s education; training military pilots at the Hawthorne School of Aeronautics; Pan American navigation and instrument training; flying the Consolidated PB2Y-3, Boeing 314, 377, and 707, Douglas DC-4 and DC-7; Pacific Division routes from San Francisco to Honolulu, Palmyra Atoll, Canton Island, Funafuti, Espiritu Santo, Brisbane, Auckland, Bangkok, Hong Kong, Calcutta, Manila, Tokyo, Korea, Saigon, and Fairbanks; his experiences during in-flight incident on Pan Am Flight 843 in 1965; experiences on flight from Calcutta that carried a large quantity of gold; encounters with Charles and Anne Lindbergh, Elizabeth Taylor and Richard Burton; describes Treasure Island in 1943; brief description of the move to the current location of San Francisco International Airport (SFO).",
     "sfomuseum:medium": "paper, ink",
     "sfomuseum:object_id": 76301,
     "sfomuseum:placetype": "object",
@@ -78,9 +78,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102085387,
-      554784711
+      554784711,
+      1729828959
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1638212093,
@@ -89,46 +91,25 @@
       1159286839,
       1159284989
     ],
-    "wof:geomhash": "bf40c3bc435019ba74db5659992d9e04",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1746755719,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1746755719,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102087579,
-        "custom_id": 1746755719,
-        "locality_id": 85922583,
-        "object_id": 1746755719,
         "postalcode_id": 554784711,
-        "region_id": 85688637
-      },
-      {
-        "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102085387,
-        "custom_id": 1746755719,
-        "object_id": 1746755719,
         "region_id": 85688637
       }
     ],
     "wof:id": 1746755719,
-    "wof:lastmodified": 1729581882,
+    "wof:lastmodified": 1798577115,
     "wof:name": "oral history transcript: Captain Frederick R. Miller",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -140,10 +121,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.370943,
-    37.61799,
-    -122.370943,
-    37.61799
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[[-122.370943,37.61799]],"type":"MultiPoint"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

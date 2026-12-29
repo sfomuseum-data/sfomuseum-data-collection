@@ -9,9 +9,9 @@
     "edtf:cessation": "194X",
     "edtf:inception": "194X",
     "geom:area": 0,
-    "geom:bbox": "-92.223900,34.725442,-92.223900,34.725442",
-    "geom:latitude": 34.725442,
-    "geom:longitude": -92.2239,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:aircraft_id": [
       1159290417
@@ -145,11 +145,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102529201,
-      102082497,
-      420547397,
-      85688549
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641341173,
@@ -157,37 +157,25 @@
       102529201,
       1159290417
     ],
-    "wof:geomhash": "17ed49c8b84547e6588e9cdced68da83",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762685025,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762685025,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102529201,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102082497,
-        "custom_id": 1762685025,
-        "locality_id": -1,
-        "neighbourhood_id": 420547397,
-        "object_id": 1762685025,
-        "region_id": 85688549
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762685025,
-    "wof:lastmodified": 1787988194,
+    "wof:lastmodified": 1798577117,
     "wof:name": "postcard: Little Rock Municipal Airport, Douglas DC-3",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -199,10 +187,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -92.2239,
-    34.725442,
-    -92.2239,
-    34.725442
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-92.2239,34.725442]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

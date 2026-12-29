@@ -9,9 +9,9 @@
     "edtf:cessation": "1994",
     "edtf:inception": "1994",
     "geom:area": 0,
-    "geom:bbox": "113.399556,23.447348,113.399556,23.447348",
-    "geom:latitude": 23.447348,
-    "geom:longitude": 113.399556,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "CN",
     "millsfield:aircraft_id": [
       1159291285
@@ -116,15 +116,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102550391,
-      102191569,
-      85632695,
-      890513087,
-      136253041,
-      85669743
+      1729828959,
+      554784711
     ],
-    "wof:country": "CN",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641941097,
     "wof:depicts": [
       1159291285,
@@ -133,36 +131,25 @@
       102550391,
       1159287917
     ],
-    "wof:geomhash": "b750e131b06fdb2fc558bfc4477c8465",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762759347,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762759347,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102550391,
-        "continent_id": 102191569,
-        "country_id": 85632695,
-        "county_id": 890513087,
-        "custom_id": 1762759347,
-        "empire_id": 136253041,
-        "object_id": 1762759347,
-        "region_id": 85669743
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762759347,
-    "wof:lastmodified": 1758613225,
+    "wof:lastmodified": 1798577121,
     "wof:name": "slide: China Southern Airlines, McDonnell Douglas MD-80, Guangzhou Baiyun International Airport (CAN)",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -174,10 +161,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    113.399556,
-    23.447348,
-    113.399556,
-    23.447348
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[[113.399556,23.447348]],"type":"MultiPoint"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

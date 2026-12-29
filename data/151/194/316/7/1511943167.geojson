@@ -10,9 +10,9 @@
     "edtf:date": "2010",
     "edtf:inception": "2010",
     "geom:area": 0,
-    "geom:bbox": "55.362737,25.250063,55.362737,25.250063",
-    "geom:latitude": 25.250063,
-    "geom:longitude": 55.362737,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:airline_id": [
       1159284333
@@ -141,54 +141,40 @@
       85633793,
       85922583,
       102087579,
-      1159160869,
       85688637,
-      102558433,
-      102191569,
-      85632573,
-      1376833603,
-      421174961,
-      85667983
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906662,
     "wof:depicts": [
       1159284333,
       102558433,
       1159288417
     ],
-    "wof:geomhash": "a4c1cdeee6f742ea89e66545ed63cbed",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511943167,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511943167,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102558433,
-        "continent_id": 102191569,
-        "country_id": 85632573,
-        "county_id": 1376833603,
-        "custom_id": 1511943167,
-        "locality_id": 421174961,
-        "neighbourhood_id": -1,
-        "object_id": 1511943167,
-        "region_id": 85667983
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511943167,
-    "wof:lastmodified": 1787988185,
+    "wof:lastmodified": 1798577110,
     "wof:name": "menu: Emirates",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -201,10 +187,10 @@
     "wof:tags": []
   },
   "bbox": [
-    55.362737,
-    25.250063,
-    55.362737,
-    25.250063
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[55.362737,25.250063]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

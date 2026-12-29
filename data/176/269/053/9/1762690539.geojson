@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "-97.643029,30.206175,-97.643029,30.206175",
-    "geom:latitude": 30.206175,
-    "geom:longitude": -97.643029,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:aircraft_id": [
       1159289759
@@ -142,12 +142,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      1746899335,
-      102081935,
-      101724577,
-      85814153,
-      85688753
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641343053,
@@ -158,37 +157,25 @@
       1159286951,
       1159286455
     ],
-    "wof:geomhash": "c1d7fb5ae9f6b7acf2db0b4402d25624",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762690539,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762690539,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 1746899335,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102081935,
-        "custom_id": 1762690539,
-        "locality_id": 101724577,
-        "neighbourhood_id": 85814153,
-        "object_id": 1762690539,
-        "region_id": 85688753
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762690539,
-    "wof:lastmodified": 1787988197,
+    "wof:lastmodified": 1798577119,
     "wof:name": "postcard: Tom Mueller Airport, Braniff International, Boeing 727",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -200,10 +187,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -97.643029,
-    30.206175,
-    -97.643029,
-    30.206175
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-97.643029,30.206175]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

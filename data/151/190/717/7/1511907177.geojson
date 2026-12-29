@@ -10,9 +10,9 @@
     "edtf:date": "1936~",
     "edtf:inception": "1936~",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616357,-122.386155,37.616357",
-    "geom:latitude": 37.616357,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:aircraft_id": [
       1159290417
@@ -79,7 +79,7 @@
     "sfomuseum:aircraft_id": [
       487
     ],
-    "sfomuseum:airline": "Transcontinental \u0026 Western Air",
+    "sfomuseum:airline": "Transcontinental & Western Air",
     "sfomuseum:airline_id": [
       875
     ],
@@ -93,7 +93,7 @@
     "sfomuseum:date_acquired": "1995-07-11",
     "sfomuseum:daterange_end": "1941-12-31",
     "sfomuseum:daterange_start": "1931-01-01",
-    "sfomuseum:description": "Ashtray issued by Transcontinental \u0026 Western Air (TWA), Douglas DC-3; silver color circular ashtray with red logotype, text \"Airtray\" and two indentations at rim, Douglas DC-3 model with red logotype and two red stripes on tail.",
+    "sfomuseum:description": "Ashtray issued by Transcontinental & Western Air (TWA), Douglas DC-3; silver color circular ashtray with red logotype, text \"Airtray\" and two indentations at rim, Douglas DC-3 model with red logotype and two red stripes on tail.",
     "sfomuseum:dimensions": "5 1/8 x 8 x 6 1/2 inches (13 x 20.3 x 16.5 cm)",
     "sfomuseum:exhibition_ids": [
       1213
@@ -112,19 +112,20 @@
     "sfomuseum:subcategory": "Ashtray",
     "src:geom": "sfomuseum#undetermined",
     "wof:belongsto": [
-      1511214249,
       102527513,
       102191575,
       85633793,
-      1511213199,
       85922583,
       102087579,
-      1511214277,
-      1511214203,
       85688637,
-      136253057
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1579906663,
     "wof:depicts": [
@@ -132,36 +133,26 @@
       1159287531,
       1159285395
     ],
-    "wof:geomhash": "30c8a918561c84bb2daa2b97fc7c5353",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213199,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214249,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511907177,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511907177,
-        "region_id": 85688637,
-        "venue_id": 1511907177,
-        "wing_id": 1511214203
-      },
-      {
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "custom_id": 1511907177,
-        "empire_id": 136253057,
-        "object_id": 1511907177,
-        "venue_id": 1511907177
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511907177,
-    "wof:lastmodified": 1758613290,
-    "wof:name": "ashtray: Transcontinental \u0026 Western Air (TWA), Douglas DC-3",
+    "wof:lastmodified": 1798577099,
+    "wof:name": "ashtray: Transcontinental & Western Air (TWA), Douglas DC-3",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
     "wof:placetype_alt": [
@@ -173,10 +164,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616357,
-    -122.386155,
-    37.616357
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[-122.386155,37.616357],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

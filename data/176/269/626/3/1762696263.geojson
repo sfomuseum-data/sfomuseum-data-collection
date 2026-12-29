@@ -9,9 +9,9 @@
     "edtf:cessation": "195X",
     "edtf:inception": "195X",
     "geom:area": 0,
-    "geom:bbox": "-122.304268,47.441823,-122.304268,47.441823",
-    "geom:latitude": 47.441823,
-    "geom:longitude": -122.304268,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:airport_id": [
       102533269
@@ -126,49 +126,36 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102533269,
-      102086191,
-      101730403,
-      85833347,
-      85688623
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641344953,
     "wof:depicts": [
       102533269
     ],
-    "wof:geomhash": "dab3b21e84c7273184687abaac52f6d8",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762696263,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762696263,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102533269,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102086191,
-        "custom_id": 1762696263,
-        "locality_id": 101730403,
-        "neighbourhood_id": 85833347,
-        "object_id": 1762696263,
-        "region_id": 85688623
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762696263,
-    "wof:lastmodified": 1787988199,
+    "wof:lastmodified": 1798577121,
     "wof:name": "postcard: Seattle - Tacoma International Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -180,10 +167,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.304268,
-    47.441823,
-    -122.304268,
-    47.441823
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.304268,47.441823]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -9,9 +9,9 @@
     "edtf:cessation": "195X",
     "edtf:inception": "195X",
     "geom:area": 0,
-    "geom:bbox": "13.387930,52.488441,13.387930,52.488441",
-    "geom:latitude": 52.488441,
-    "geom:longitude": 13.38793,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159290421
@@ -107,54 +107,37 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      1108815537,
-      102548983,
-      102191581,
-      85633111,
-      102063945,
-      101748799,
-      420784305,
-      85682499
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641340359,
     "wof:depicts": [
       102548983,
       1159290421
     ],
-    "wof:geomhash": "572f28daeb1561f9a27ce3f2814130f0",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762682521,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762682521,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "borough_id": 1108815537,
-        "campus_id": 102548983,
-        "continent_id": 102191581,
-        "country_id": 85633111,
-        "county_id": 102063945,
-        "custom_id": 1762682521,
-        "locality_id": 101748799,
-        "neighbourhood_id": 420784305,
-        "object_id": 1762682521,
-        "region_id": 85682499
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762682521,
-    "wof:lastmodified": 1787988193,
+    "wof:lastmodified": 1798577117,
     "wof:name": "postcard: Berlin Templehof Airport, Douglas DC-4",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -166,10 +149,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    13.38793,
-    52.488441,
-    13.38793,
-    52.488441
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[13.38793,52.488441]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

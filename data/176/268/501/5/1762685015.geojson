@@ -9,9 +9,9 @@
     "edtf:cessation": "1978",
     "edtf:inception": "1978",
     "geom:area": 0,
-    "geom:bbox": "-118.389510,33.677724,-117.866280,33.942593",
-    "geom:latitude": 33.8101585,
-    "geom:longitude": -118.127895,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:airport_id": [
       102533795,
@@ -58,7 +58,7 @@
       ]
     },
     "millsfield:images_texts": [
-      "AIRPORT\nSERVICE\nORANGE COUNTY DIVISION SCHEDULE\nEFFECTIVE\nSEPT. 10, 1978\n10.\nEXPRESS SERVICE\nDIRECTLY TO AIRLINE TERMINALS\nTERMINAL POINTS\nANAHEIM -\nDisneyland Hotel - 1441 So. West St.\nGrand Hotel - 1 Hotel Way\nBUENA PARK -\nHoliday Inn Plaza - 7000 Beach Blvd.\nEL TORO -\nMarine Corps Base\nFULLERTON-\nVilla Del Sol - 305 N. Harbor\nLAGUNA HILLS — Hyatt Lodge\nLONG BEACH AIRPORT-\n4100 Donald Douglas Drive\nMISSION VIEJO -\nHoliday Inn - 25205 La Paz Rd.\nNEWPORT BEACH—\nNewporter Inn - 1107 Jamboree Rd.\nORANGE -\nTown \u0026 Country - 777 So. Main\nORANGE COUNTY AIRPORT -\n19051 Airport Way North\nSANTA ANA -\nSaddleback Inn - 1660 E. 1st St.\nSEAL BEACH\nLeisure World - 13533 Seal Beach Blvd.\nEFFECTIVE SEPTEMBER 10, 1978"
+      "AIRPORT\nSERVICE\nORANGE COUNTY DIVISION SCHEDULE\nEFFECTIVE\nSEPT. 10, 1978\n10.\nEXPRESS SERVICE\nDIRECTLY TO AIRLINE TERMINALS\nTERMINAL POINTS\nANAHEIM -\nDisneyland Hotel - 1441 So. West St.\nGrand Hotel - 1 Hotel Way\nBUENA PARK -\nHoliday Inn Plaza - 7000 Beach Blvd.\nEL TORO -\nMarine Corps Base\nFULLERTON-\nVilla Del Sol - 305 N. Harbor\nLAGUNA HILLS — Hyatt Lodge\nLONG BEACH AIRPORT-\n4100 Donald Douglas Drive\nMISSION VIEJO -\nHoliday Inn - 25205 La Paz Rd.\nNEWPORT BEACH—\nNewporter Inn - 1107 Jamboree Rd.\nORANGE -\nTown & Country - 777 So. Main\nORANGE COUNTY AIRPORT -\n19051 Airport Way North\nSANTA ANA -\nSaddleback Inn - 1660 E. 1st St.\nSEAL BEACH\nLeisure World - 13533 Seal Beach Blvd.\nEFFECTIVE SEPTEMBER 10, 1978"
     ],
     "millsfield:images_texts_ids": [
       1762698149
@@ -103,16 +103,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102533795,
-      102086957,
-      85923517,
-      1108692797,
-      85856747,
-      102534161,
-      102080847,
-      85923075,
-      85847111
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641341168,
@@ -120,49 +115,25 @@
       102534161,
       102533795
     ],
-    "wof:geomhash": "4238c8a9961bf200442698f3381409a0",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762685015,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762685015,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102533795,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102086957,
-        "custom_id": 1762685015,
-        "locality_id": 85923517,
-        "macrohood_id": 1108692797,
-        "neighbourhood_id": 85856747,
-        "object_id": 1762685015,
-        "region_id": 85688637
-      },
-      {
-        "campus_id": 102534161,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102080847,
-        "custom_id": 1762685015,
-        "locality_id": 85923075,
-        "neighbourhood_id": 85847111,
-        "object_id": 1762685015,
+        "postalcode_id": 554784711,
         "region_id": 85688637
       }
     ],
     "wof:id": 1762685015,
-    "wof:lastmodified": 1787988194,
+    "wof:lastmodified": 1798577117,
     "wof:name": "timetable: Airport Service, Orange County Division schedule (airport to airport shuttle)",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -174,10 +145,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -118.38951,
-    33.677724,
-    -117.86628,
-    33.942593
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-118.38951,33.942593],[-117.86628,33.677724]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "-118.389510,33.942593,-118.389510,33.942593",
-    "geom:latitude": 33.942593,
-    "geom:longitude": -118.38951,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:aircraft_id": [
       1159289759,
@@ -85,7 +85,7 @@
     },
     "millsfield:images_texts": [
       "UNITED\nLos Angeles International Airport",
-      "LOS ANGELES INTERNATIONAL AIRPORT\nA portion of the famous airport can be seen. Note the plane\njust taking off. This plane will be over the Pacific Ocean\nin a matter of seconds.\nPLACE\nSTAMP\nHERE\nCL-39\nWESTERN PUBLISHING \u0026 NOVELTY CO.. LOS ANGELES, CALIF. 90012\nMIRRO-KROME\nCARD BY H. S.\nCROCKER CO., INC., LOS ANGELES, CALIF. 90057\nADDRESS ONLY\nINTERNATIONAL\n.10\n2015.166.2069"
+      "LOS ANGELES INTERNATIONAL AIRPORT\nA portion of the famous airport can be seen. Note the plane\njust taking off. This plane will be over the Pacific Ocean\nin a matter of seconds.\nPLACE\nSTAMP\nHERE\nCL-39\nWESTERN PUBLISHING & NOVELTY CO.. LOS ANGELES, CALIF. 90012\nMIRRO-KROME\nCARD BY H. S.\nCROCKER CO., INC., LOS ANGELES, CALIF. 90057\nADDRESS ONLY\nINTERNATIONAL\n.10\n2015.166.2069"
     ],
     "millsfield:images_texts_ids": [
       1762711465,
@@ -136,12 +136,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102533795,
-      102086957,
-      85923517,
-      1108692797,
-      85856747
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641341616,
@@ -152,38 +151,25 @@
       1159289759,
       1159290435
     ],
-    "wof:geomhash": "fecd3d7ab1fc2bc81dc4fce83bbb8c45",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762686321,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762686321,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102533795,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102086957,
-        "custom_id": 1762686321,
-        "locality_id": 85923517,
-        "macrohood_id": 1108692797,
-        "neighbourhood_id": 85856747,
-        "object_id": 1762686321,
+        "postalcode_id": 554784711,
         "region_id": 85688637
       }
     ],
     "wof:id": 1762686321,
-    "wof:lastmodified": 1787988195,
+    "wof:lastmodified": 1798577118,
     "wof:name": "postcard: Los Angeles International Airport, United Air Lines, Boeing 727, Douglas DC-7 (right)",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -195,10 +181,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -118.38951,
-    33.942593,
-    -118.38951,
-    33.942593
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-118.38951,33.942593]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

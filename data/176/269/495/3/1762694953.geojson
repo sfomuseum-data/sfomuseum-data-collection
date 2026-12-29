@@ -9,9 +9,9 @@
     "edtf:cessation": "196X",
     "edtf:inception": "196X",
     "geom:area": 0,
-    "geom:bbox": "20.974379,52.171214,20.974379,52.171214",
-    "geom:latitude": 52.171214,
-    "geom:longitude": 20.974379,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159290959
@@ -145,16 +145,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102542051,
-      102191581,
-      85633723,
-      102079951,
-      101752777,
-      85906709,
-      85687257
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641344483,
     "wof:depicts": [
       1159290959,
@@ -163,37 +160,25 @@
       1159288877,
       1159284705
     ],
-    "wof:geomhash": "9330789eb4dbc5bbc7d13738b24dd6b7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 102542051,
-        "continent_id": 102191581,
-        "country_id": 85633723,
-        "county_id": 102079951,
-        "custom_id": 1762694953,
-        "locality_id": 101752777,
-        "neighbourhood_id": 85906709,
-        "object_id": 1762694953,
-        "region_id": 85687257
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762694953,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762694953,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762694953,
-    "wof:lastmodified": 1787988198,
+    "wof:lastmodified": 1798577121,
     "wof:name": "postcard: LOT Polish Airlines, Ilyushin Il-62, Warsaw airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -205,10 +190,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    20.974379,
-    52.171214,
-    20.974379,
-    52.171214
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[20.974379,52.171214]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

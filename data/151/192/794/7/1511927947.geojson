@@ -10,9 +10,9 @@
     "edtf:date": "1999~",
     "edtf:inception": "1999~",
     "geom:area": 0,
-    "geom:bbox": "101.711817,2.743994,101.711817,2.743994",
-    "geom:latitude": 2.743994,
-    "geom:longitude": 101.711817,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "isbn:number": "3930698242 9783930698240",
     "iso:country": "",
     "loc:named_authorities": [
@@ -33,7 +33,7 @@
     "sfomuseum:airport_id": [
       63
     ],
-    "sfomuseum:author": "Sharp, Dennis \u0026 Slessor, Catherine",
+    "sfomuseum:author": "Sharp, Dennis & Slessor, Catherine",
     "sfomuseum:callnumber": "NA6305.G32 K87 1999",
     "sfomuseum:category": "Book",
     "sfomuseum:classification_id": 105,
@@ -65,53 +65,40 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      102551991,
-      102191569,
-      85632739,
-      890489971,
-      102023173,
-      85675163
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
       "isbn:number": "3930698242 9783930698240"
     },
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1618962236,
     "wof:depicts": [
       102551991
     ],
-    "wof:geomhash": "67801b0cf155ce9d07e5be19ce59872d",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 102551991,
-        "continent_id": 102191569,
-        "country_id": 85632739,
-        "county_id": 890489971,
-        "custom_id": 1511927947,
-        "locality_id": 102023173,
-        "object_id": 1511927947,
-        "region_id": 85675163
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511927947,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511927947,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511927947,
-    "wof:lastmodified": 1757537501,
+    "wof:lastmodified": 1798577105,
     "wof:name": "Kisho Kurokawa: Kuala Lumpur International Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -124,10 +111,10 @@
     "wof:tags": []
   },
   "bbox": [
-    101.711817,
-    2.743994,
-    101.711817,
-    2.743994
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[[101.711817,2.743994]],"type":"MultiPoint"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

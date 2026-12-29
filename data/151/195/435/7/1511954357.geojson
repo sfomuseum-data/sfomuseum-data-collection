@@ -10,9 +10,9 @@
     "edtf:date": "1946-11-01",
     "edtf:inception": "1946-11-01",
     "geom:area": 0,
-    "geom:bbox": "-87.218876,14.053919,-87.218876,14.053919",
-    "geom:latitude": 14.053919,
-    "geom:longitude": -87.218876,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:airline_id": [
       1159284991
@@ -151,15 +151,14 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      102556365,
-      85632323,
-      1108701727,
-      85793879,
-      85671863
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906656,
     "wof:depicts": [
       1159284989,
@@ -167,37 +166,25 @@
       1159284991,
       1159286839
     ],
-    "wof:geomhash": "e12cae842cf0ae4296dfa211381cd405",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511954357,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511954357,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102556365,
-        "continent_id": 102191575,
-        "country_id": 85632323,
-        "county_id": 1108701727,
-        "custom_id": 1511954357,
-        "locality_id": -1,
-        "neighbourhood_id": 85793879,
-        "object_id": 1511954357,
-        "region_id": 85671863
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511954357,
-    "wof:lastmodified": 1787988189,
+    "wof:lastmodified": 1798577113,
     "wof:name": "airmail flight cover: Pan American World Airways System, 1946 airmail test",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -210,10 +197,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -87.218876,
-    14.053919,
-    -87.218876,
-    14.053919
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-87.218876,14.053919]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "-8.487283,51.848966,-8.487283,51.848966",
-    "geom:latitude": 51.848966,
-    "geom:longitude": -8.487283,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "IE",
     "millsfield:aircraft_id": [
       1159291963
@@ -157,14 +157,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102547663,
-      102191581,
-      85633241,
-      85684963,
-      1746652153
+      1729828959,
+      554784711
     ],
-    "wof:country": "IE",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641344229,
     "wof:depicts": [
       102547663,
@@ -173,37 +172,25 @@
       1159288269,
       1159283495
     ],
-    "wof:geomhash": "ba710614c9f5d4f74af031f6e8238e21",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762694185,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762694185,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102547663,
-        "continent_id": 102191581,
-        "country_id": 85633241,
-        "county_id": 1746652153,
-        "custom_id": 1762694185,
-        "locality_id": -1,
-        "neighbourhood_id": -1,
-        "object_id": 1762694185,
-        "region_id": 85684963
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762694185,
-    "wof:lastmodified": 1787988198,
+    "wof:lastmodified": 1798577120,
     "wof:name": "postcard: Cork Airport, Vickers Viscount, Aer Lingus",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -215,10 +202,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -8.487283,
-    51.848966,
-    -8.487283,
-    51.848966
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-8.487283,51.848966]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

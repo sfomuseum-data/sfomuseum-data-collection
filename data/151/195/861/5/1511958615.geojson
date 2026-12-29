@@ -10,9 +10,9 @@
     "edtf:date": "1915",
     "edtf:inception": "1915",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616357,-122.386155,37.616357",
-    "geom:latitude": 37.616357,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "millsfield:category_id": 1511214209,
     "millsfield:collection_id": 1511214207,
@@ -29,7 +29,7 @@
     "sfomuseum:date_acquired": "2015-05-11",
     "sfomuseum:daterange_end": "2015-12-31",
     "sfomuseum:daterange_start": "1915-01-01",
-    "sfomuseum:description": "Contemporary contact print of vintage glass negative depicting scene from Panama-Pacific International Exposition, San Francisco, February 20 through December 4, 1915; view of six men and women looking up toward sky; small building in background; “21548” written in lower left corner; handwritten inscription on original sleeve, “21548 / Mrs. Pettirossi \u0026 group watching Pettirossi fly.”",
+    "sfomuseum:description": "Contemporary contact print of vintage glass negative depicting scene from Panama-Pacific International Exposition, San Francisco, February 20 through December 4, 1915; view of six men and women looking up toward sky; small building in background; “21548” written in lower left corner; handwritten inscription on original sleeve, “21548 / Mrs. Pettirossi & group watching Pettirossi fly.”",
     "sfomuseum:dimensions": "8 x 10 inches (20.3 x 25.4 cm)",
     "sfomuseum:medium": "gelatin silver print",
     "sfomuseum:object_id": 173861,
@@ -38,41 +38,41 @@
     "sfomuseum:subcategory": "Print, Photograph",
     "src:geom": "sfomuseum#undetermined",
     "wof:belongsto": [
-      1511214209,
       102527513,
       102191575,
       85633793,
-      1511213367,
       85922583,
       102087579,
-      1511214277,
-      1511214207,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1618962263,
-    "wof:geomhash": "30c8a918561c84bb2daa2b97fc7c5353",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213367,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214209,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511958615,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511958615,
-        "region_id": 85688637,
-        "venue_id": 1511958615,
-        "wing_id": 1511214207
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511958615,
-    "wof:lastmodified": 1716579578,
+    "wof:lastmodified": 1798577114,
     "wof:name": "photograph: Panama-Pacific International Exposition",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -85,10 +85,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616357,
-    -122.386155,
-    37.616357
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[-122.386155,37.616357],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

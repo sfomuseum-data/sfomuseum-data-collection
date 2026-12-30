@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "-106.456607,42.903207,-106.456607,42.903207",
-    "geom:latitude": 42.903207,
-    "geom:longitude": -106.456607,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:aircraft_id": [
       1159290427
@@ -144,10 +144,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102525293,
-      102080753,
-      85688475
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641343250,
@@ -157,37 +158,25 @@
       102525293,
       1159287595
     ],
-    "wof:geomhash": "d625794f461e101fa80fe1c08973a024",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762691125,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762691125,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102525293,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102080753,
-        "custom_id": 1762691125,
-        "locality_id": -1,
-        "neighbourhood_id": -1,
-        "object_id": 1762691125,
-        "region_id": 85688475
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762691125,
-    "wof:lastmodified": 1787988197,
+    "wof:lastmodified": 1798577119,
     "wof:name": "postcard: Natrona County Airport, Douglas DC-6, Western Airlines",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -199,10 +188,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -106.456607,
-    42.903207,
-    -106.456607,
-    42.903207
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-106.456607,42.903207]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

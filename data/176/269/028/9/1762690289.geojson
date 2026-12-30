@@ -9,9 +9,9 @@
     "edtf:cessation": "1960~",
     "edtf:inception": "1960~",
     "geom:area": 0,
-    "geom:bbox": "-0.183008,51.144421,-0.183008,51.144421",
-    "geom:latitude": 51.144421,
-    "geom:longitude": -0.183008,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:airport_id": [
       102556713
@@ -74,7 +74,7 @@
     },
     "millsfield:images_texts": [
       "7550\nAN ABRIAL VIEW OF CATWICK AIRPORT SHOWING\nTHE MAIN ROAD AND RAIL LINK WITH THE TERMINAL BUIL\nING.\n•\n• Copyright British European Ahwaks\nGA.103",
-      "20\nPOST Fry's CARD\nPUBLISHED BY A. V. FRY \u0026 CO., LTD. LONDON. (COPYRIGHT)\nGREETINGS\nADDRESS\n- THIS IS A REAL PHOTOGRAPH -\n2015.166.2042"
+      "20\nPOST Fry's CARD\nPUBLISHED BY A. V. FRY & CO., LTD. LONDON. (COPYRIGHT)\nGREETINGS\nADDRESS\n- THIS IS A REAL PHOTOGRAPH -\n2015.166.2042"
     ],
     "millsfield:images_texts_ids": [
       1762711343,
@@ -116,52 +116,36 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102556713,
-      102191581,
-      85633159,
-      1360698757,
-      101750321,
-      404227469,
-      1360698607
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641342961,
     "wof:depicts": [
       102556713
     ],
-    "wof:geomhash": "c72b42f76691c2af4a3ce2fd5eac3bd7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762690289,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762690289,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102556713,
-        "continent_id": 102191581,
-        "country_id": 85633159,
-        "county_id": 1360698757,
-        "custom_id": 1762690289,
-        "locality_id": 101750321,
-        "macroregion_id": 404227469,
-        "neighbourhood_id": -1,
-        "object_id": 1762690289,
-        "region_id": 1360698607
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762690289,
-    "wof:lastmodified": 1787988197,
+    "wof:lastmodified": 1798577119,
     "wof:name": "postcard: London Gatwick Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -173,10 +157,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -0.183008,
-    51.144421,
-    -0.183008,
-    51.144421
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-0.183008,51.144421]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

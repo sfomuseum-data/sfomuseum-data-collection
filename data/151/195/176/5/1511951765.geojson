@@ -10,9 +10,9 @@
     "edtf:date": "1985",
     "edtf:inception": "1985",
     "geom:area": 0,
-    "geom:bbox": "13.004300,47.793301,13.004300,47.793301",
-    "geom:latitude": 47.793301,
-    "geom:longitude": 13.0043,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159289873
@@ -132,56 +132,39 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      102556259,
-      102191581,
-      85632785,
-      102049779,
-      1108837079,
-      101754149,
-      85898509,
-      85681681
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906677,
     "wof:depicts": [
       102556259,
       1159289873,
       1159293593
     ],
-    "wof:geomhash": "37bcf92e59320d2d7b843c786e55d456",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511951765,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511951765,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102556259,
-        "continent_id": 102191581,
-        "country_id": 85632785,
-        "county_id": 102049779,
-        "custom_id": 1511951765,
-        "localadmin_id": 1108837079,
-        "locality_id": 101754149,
-        "neighbourhood_id": 85898509,
-        "object_id": 1511951765,
-        "region_id": 85681681
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511951765,
-    "wof:lastmodified": 1787988188,
+    "wof:lastmodified": 1798577113,
     "wof:name": "timetable: Salzburg Airport, pocket schedule",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -194,10 +177,10 @@
     "wof:tags": []
   },
   "bbox": [
-    13.0043,
-    47.793301,
-    13.0043,
-    47.793301
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[13.0043,47.793301]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

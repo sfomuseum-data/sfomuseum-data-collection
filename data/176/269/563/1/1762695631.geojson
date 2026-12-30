@@ -9,9 +9,9 @@
     "edtf:cessation": "196X",
     "edtf:inception": "196X",
     "geom:area": 0,
-    "geom:bbox": "-122.422714,37.783740,-122.422714,37.783740",
-    "geom:latitude": 37.783740105227224,
-    "geom:longitude": -122.42271423339845,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "geotag:depictions": [
       1762707113
     ],
@@ -153,7 +153,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641344723,
@@ -163,26 +167,25 @@
       1159285141,
       1159288051
     ],
-    "wof:geomhash": "40808f6ae70d484cbdd9f33d241f6d61",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762695631,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762695631,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762695631,
-    "wof:lastmodified": 1787988199,
+    "wof:lastmodified": 1798577121,
     "wof:name": "postcard: San Francisco and Oakland Helicopter Airlines, Sikorsky S-62, San Francisco",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -194,10 +197,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.42271423339845,
-    37.783740105227224,
-    -122.42271423339845,
-    37.783740105227224
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.42271423339845,37.783740105227224]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

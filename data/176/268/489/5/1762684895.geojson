@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "11.343889,47.260278,11.343889,47.260278",
-    "geom:latitude": 47.260278,
-    "geom:longitude": 11.343889,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "AT",
     "millsfield:aircraft_id": [
       1159289827,
@@ -148,14 +148,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102556255,
-      85632785,
-      102049735,
-      85904329,
-      85681661
+      1729828959,
+      554784711
     ],
-    "wof:country": "AT",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641341134,
     "wof:depicts": [
       1159290341,
@@ -165,35 +164,25 @@
       1159289827,
       102556255
     ],
-    "wof:geomhash": "a161eefcbab3804dd274911a2959a6f0",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 102556255,
-        "country_id": 85632785,
-        "county_id": 102049735,
-        "custom_id": 1762684895,
-        "neighbourhood_id": 85904329,
-        "object_id": 1762684895,
-        "region_id": 85681661
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762684895,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762684895,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762684895,
-    "wof:lastmodified": 1787988194,
+    "wof:lastmodified": 1798577117,
     "wof:name": "postcard: Sobel, Boeing 737-200, de Havilland DHC-7, Innsbruck Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -205,10 +194,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    11.343889,
-    47.260278,
-    11.343889,
-    47.260278
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[11.343889,47.260278]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

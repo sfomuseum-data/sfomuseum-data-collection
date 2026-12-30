@@ -10,9 +10,9 @@
     "edtf:date": "1935-04-16",
     "edtf:inception": "1935-04-16",
     "geom:area": 0,
-    "geom:bbox": "-157.837169,21.330576,-73.767075,40.713095",
-    "geom:latitude": 35.0547074,
-    "geom:longitude": -119.7217186,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "georef:depicted": {
       "depiction": [
         404529563
@@ -175,7 +175,7 @@
     "sfomuseum:date_acquired": "2013-05-31",
     "sfomuseum:daterange_end": "1935-04-16",
     "sfomuseum:daterange_start": "1935-04-16",
-    "sfomuseum:description": "a. Airmail flight cover, Pan American Airways, first Pacific survey flight between California and Hawaii; blue stamped cachet at left, “First flight Hawaii-California” and red stamped cachet at right, “First flight California-Hawaii”; postmarked April 16, 1935 in San Francisco and April 23, 1935 and April 22, 1935 in Honolulu with football-shaped cancellations over two orange 6-cent stamps and one orange 6-cent postage indicia; backstamps: April 16, 1935 in Alameda and April 17, 1935 in Honolulu.\rb. Backing sheet with two sets of mounting corners, with handwritten caption: “Pan American survey flight - San Francisco to Honolulu \u0026 return”, and black and white photocopy of Pan American Clipper over Golden Gate Bridge.",
+    "sfomuseum:description": "a. Airmail flight cover, Pan American Airways, first Pacific survey flight between California and Hawaii; blue stamped cachet at left, “First flight Hawaii-California” and red stamped cachet at right, “First flight California-Hawaii”; postmarked April 16, 1935 in San Francisco and April 23, 1935 and April 22, 1935 in Honolulu with football-shaped cancellations over two orange 6-cent stamps and one orange 6-cent postage indicia; backstamps: April 16, 1935 in Alameda and April 17, 1935 in Honolulu.\rb. Backing sheet with two sets of mounting corners, with handwritten caption: “Pan American survey flight - San Francisco to Honolulu & return”, and black and white photocopy of Pan American Clipper over Golden Gate Bridge.",
     "sfomuseum:dimensions": "3 3/4 x 6 1/2 inches (9.5 x 16.5 cm)",
     "sfomuseum:media_ids": [
       1527852489,
@@ -196,75 +196,40 @@
       85922583,
       102087579,
       85688637,
-      404529563,
-      102085417,
-      85937601,
-      85688671,
-      102086959,
-      85921923,
-      421205767,
-      102082377,
-      85977539,
-      85825929,
-      85688543
+      102527513,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906656,
     "wof:depicts": [
       1159284991,
       1159286839
     ],
-    "wof:geomhash": "32fdfe2b289706575c69adc571373600",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102085417,
-        "custom_id": 1511954455,
-        "locality_id": 85937601,
-        "object_id": 1511954455,
-        "region_id": 85688671
-      },
-      {
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102086959,
-        "custom_id": 1511954455,
-        "locality_id": 85921923,
-        "object_id": 1511954455,
-        "region_id": 85688637
-      },
-      {
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "custom_id": 1511954455,
-        "marinearea_id": 404529563,
-        "object_id": 1511954455
-      },
-      {
+        "campus_id": 102527513,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511954455,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
+        "neighbourhood_id": -1,
         "object_id": 1511954455,
+        "postalcode_id": 554784711,
         "region_id": 85688637
-      },
-      {
-        "borough_id": 421205767,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102082377,
-        "custom_id": 1511954455,
-        "locality_id": 85977539,
-        "neighbourhood_id": 85825929,
-        "object_id": 1511954455,
-        "region_id": 85688543
       }
     ],
     "wof:id": 1511954455,
-    "wof:lastmodified": 1787988189,
+    "wof:lastmodified": 1798577113,
     "wof:name": "airmail flight cover: Pan American Airways, first Pacific survey flight, California - Hawaii and return route",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -277,10 +242,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -157.837169,
-    21.330576,
-    -73.767075,
-    40.713095
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-73.767075,40.713095],[-157.837169,21.330576],[-122.431272,37.778008],[-122.273474,37.75478],[-122.299603,37.697078]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

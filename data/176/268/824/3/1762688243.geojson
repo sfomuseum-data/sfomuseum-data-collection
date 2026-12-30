@@ -9,9 +9,9 @@
     "edtf:cessation": "195X",
     "edtf:inception": "195X",
     "geom:area": 0,
-    "geom:bbox": "-54.572648,48.945249,-54.572648,48.945249",
-    "geom:latitude": 48.945249,
-    "geom:longitude": -54.572648,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159292981
@@ -151,13 +151,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102554455,
-      85633041,
-      1158869013,
-      85682123
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641342244,
     "wof:depicts": [
       1159287541,
@@ -166,37 +166,25 @@
       1159292981,
       1159293697
     ],
-    "wof:geomhash": "99afd6a051f263f5ef47db94ead47ffb",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 102554455,
-        "continent_id": 102191575,
-        "country_id": 85633041,
-        "county_id": 1158869013,
-        "custom_id": 1762688243,
-        "locality_id": -1,
-        "neighbourhood_id": -1,
-        "object_id": 1762688243,
-        "region_id": 85682123
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762688243,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762688243,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762688243,
-    "wof:lastmodified": 1787988196,
+    "wof:lastmodified": 1798577118,
     "wof:name": "postcard: KLM (Royal Dutch Airlines), Lockheed Constellation, Gander Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -208,10 +196,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -54.572648,
-    48.945249,
-    -54.572648,
-    48.945249
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-54.572648,48.945249]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

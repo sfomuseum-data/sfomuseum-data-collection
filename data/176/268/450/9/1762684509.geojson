@@ -9,9 +9,9 @@
     "edtf:cessation": "195X",
     "edtf:inception": "195X",
     "geom:area": 0,
-    "geom:bbox": "-118.353322,34.196704,-118.353322,34.196704",
-    "geom:latitude": 34.196704,
-    "geom:longitude": -118.353322,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:aircraft_id": [
       1159290417
@@ -95,7 +95,7 @@
       ]
     },
     "millsfield:images_texts": [
-      "LOCKHEED AIR TERMINAL\nBurbank, California\nOne of the two great Air Terminals serving the Los\nAngeles Area.\nCharles\nSchmoon\nP12511\n-\nGan 291944\nADDRESS ONLY\n'Plastichrome\" Ly Colourpichure, Bosion 15, Mass., U.S.A.\nDISTRIBUTED BY A.\nMITOCK \u0026 SONS, 135612 VENTURA BLVD., SHERMAN OAKS, CALIF.\nPLACE\nSTAMP\nHERE\nEmil Cuhel\n2015.166.1822"
+      "LOCKHEED AIR TERMINAL\nBurbank, California\nOne of the two great Air Terminals serving the Los\nAngeles Area.\nCharles\nSchmoon\nP12511\n-\nGan 291944\nADDRESS ONLY\n'Plastichrome\" Ly Colourpichure, Bosion 15, Mass., U.S.A.\nDISTRIBUTED BY A.\nMITOCK & SONS, 135612 VENTURA BLVD., SHERMAN OAKS, CALIF.\nPLACE\nSTAMP\nHERE\nEmil Cuhel\n2015.166.1822"
     ],
     "millsfield:images_texts_ids": [
       1762710347
@@ -140,10 +140,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      1746879085,
-      102086957,
-      85923691
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641341012,
@@ -151,36 +152,25 @@
       1746879085,
       1159290417
     ],
-    "wof:geomhash": "aa27fc90c742041ff2640ce4ac2cf3bc",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 1746879085,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102086957,
-        "custom_id": 1762684509,
-        "locality_id": 85923691,
-        "object_id": 1762684509,
-        "region_id": 85688637
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762684509,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762684509,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762684509,
-    "wof:lastmodified": 1787988194,
+    "wof:lastmodified": 1798577117,
     "wof:name": "postcard: Douglas DC-3, Lockheed Air Terminal (Burbank)",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -192,10 +182,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -118.353322,
-    34.196704,
-    -118.353322,
-    34.196704
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-118.353322,34.196704]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

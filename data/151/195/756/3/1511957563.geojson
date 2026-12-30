@@ -10,9 +10,9 @@
     "edtf:date": "1949-01-20",
     "edtf:inception": "1949-01-20",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616357,-122.386155,37.616357",
-    "geom:latitude": 37.616357,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "millsfield:airline_id": [
       1159284989
@@ -95,7 +95,7 @@
       ]
     },
     "millsfield:images_texts": [
-      "PAR\nAVION\nU.S\nFAM\n18\nAIR MAIL\nPAA\n-\nFIRST\nFLIGHT\nNEW YORK.N.Y. \u0026 BOSTON.MASS\nTO BASRA, IRAQ\nVITA TI\nBOSTON\nJAN\n20\n8 PM\n1949\nMASS:\nAIR MAIL\nEE.\nUNITED STAT\n250\nPOSTAGE\nPAR\nAVION\n5.\nI. Sawarth\n3L57 Auramu\nt\nR\nM\nL",
+      "PAR\nAVION\nU.S\nFAM\n18\nAIR MAIL\nPAA\n-\nFIRST\nFLIGHT\nNEW YORK.N.Y. & BOSTON.MASS\nTO BASRA, IRAQ\nVITA TI\nBOSTON\nJAN\n20\n8 PM\n1949\nMASS:\nAIR MAIL\nEE.\nUNITED STAT\n250\nPOSTAGE\nPAR\nAVION\n5.\nI. Sawarth\n3L57 Auramu\nt\nR\nM\nL",
       "OS\n63 NUTSBI"
     ],
     "millsfield:images_texts_ids": [
@@ -119,7 +119,7 @@
     "sfomuseum:date_acquired": "2015-02-02",
     "sfomuseum:daterange_end": "1949-01-20",
     "sfomuseum:daterange_start": "1949-01-20",
-    "sfomuseum:description": "First airmail flight cover, Pan American World Airways, F.A.M. Route 18, New York and Boston - Basra, Iraq; blue cachet at left depicting oil towers with text, “U.S. Air Mail / F.A.M. 18 P.A.A. / First Flight / New York, N.Y. \u0026 Boston, Mass. to Basra, Iraq”; postmarked January 20, 1949, Boston, with 25-cent postage stamp envelope addressed to E. P. Haworth, Kansas City, Missouri; backstamped January 23, 1949, Basra.",
+    "sfomuseum:description": "First airmail flight cover, Pan American World Airways, F.A.M. Route 18, New York and Boston - Basra, Iraq; blue cachet at left depicting oil towers with text, “U.S. Air Mail / F.A.M. 18 P.A.A. / First Flight / New York, N.Y. & Boston, Mass. to Basra, Iraq”; postmarked January 20, 1949, Boston, with 25-cent postage stamp envelope addressed to E. P. Haworth, Kansas City, Missouri; backstamped January 23, 1949, Basra.",
     "sfomuseum:dimensions": "3 3/4 x 6 1/2 inches (9.5 x 16.5 cm)",
     "sfomuseum:media_ids": [
       1527856625,
@@ -133,45 +133,45 @@
     "sfomuseum:subcategory": "Airmail Flight Cover",
     "src:geom": "sfomuseum#undetermined",
     "wof:belongsto": [
-      1511214215,
       102527513,
       102191575,
       85633793,
-      1511213159,
       85922583,
       102087579,
-      1511214277,
-      1511214207,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906669,
     "wof:depicts": [
       1159284989,
       1159286839
     ],
-    "wof:geomhash": "30c8a918561c84bb2daa2b97fc7c5353",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213159,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214215,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511957563,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511957563,
-        "region_id": 85688637,
-        "venue_id": 1511957563,
-        "wing_id": 1511214207
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511957563,
-    "wof:lastmodified": 1787988190,
+    "wof:lastmodified": 1798577114,
     "wof:name": "airmail flight cover: Pan American World Airways, FAM-18, New York and Boston - Basra route",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -184,10 +184,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616357,
-    -122.386155,
-    37.616357
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616357]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

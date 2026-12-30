@@ -9,9 +9,9 @@
     "edtf:cessation": "195X",
     "edtf:inception": "195X",
     "geom:area": 0,
-    "geom:bbox": "172.544508,-43.490585,172.544508,-43.490585",
-    "geom:latitude": -43.490585,
-    "geom:longitude": 172.544508,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159290553
@@ -142,15 +142,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102552387,
-      102191583,
-      85633345,
-      102079401,
-      85772947,
-      85687179
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641342960,
     "wof:depicts": [
       102552387,
@@ -159,37 +157,25 @@
       1159288777,
       1159285607
     ],
-    "wof:geomhash": "adf6a6d6a93b095cb686dfffe29cc713",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762690285,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762690285,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102552387,
-        "continent_id": 102191583,
-        "country_id": 85633345,
-        "county_id": 102079401,
-        "custom_id": 1762690285,
-        "locality_id": -1,
-        "neighbourhood_id": 85772947,
-        "object_id": 1762690285,
-        "region_id": 85687179
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762690285,
-    "wof:lastmodified": 1787988197,
+    "wof:lastmodified": 1798577119,
     "wof:name": "postcard: NAC, Fairchild F-27, Christchurch International Airport (New Zealand)",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -201,10 +187,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    172.544508,
-    -43.490585,
-    172.544508,
-    -43.490585
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[172.544508,-43.490585]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

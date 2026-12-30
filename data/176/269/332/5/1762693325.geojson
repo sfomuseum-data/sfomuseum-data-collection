@@ -9,9 +9,9 @@
     "edtf:cessation": "196X",
     "edtf:inception": "196X",
     "geom:area": 0,
-    "geom:bbox": "16.566135,48.115990,16.566135,48.115990",
-    "geom:latitude": 48.11599,
-    "geom:longitude": 16.566135,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159292791
@@ -145,15 +145,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102556267,
-      102191581,
-      85632785,
-      102049843,
-      1108836277,
-      85681671
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641343938,
     "wof:depicts": [
       1159287521,
@@ -162,38 +160,25 @@
       1159283947,
       102556267
     ],
-    "wof:geomhash": "2afa1f3a38204aadcfee626c562a9b2d",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 102556267,
-        "continent_id": 102191581,
-        "country_id": 85632785,
-        "county_id": 102049843,
-        "custom_id": 1762693325,
-        "localadmin_id": 1108836277,
-        "locality_id": -1,
-        "neighbourhood_id": -1,
-        "object_id": 1762693325,
-        "region_id": 85681671
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762693325,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762693325,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762693325,
-    "wof:lastmodified": 1787988198,
+    "wof:lastmodified": 1798577120,
     "wof:name": "postcard: Vienna - Schwechat Airport, Sud Aviation Caravelle, Austrian Airlines",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -205,10 +190,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    16.566135,
-    48.11599,
-    16.566135,
-    48.11599
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[16.566135,48.11599]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

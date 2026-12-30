@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "-47.138611,-23.009712,-47.138611,-23.009712",
-    "geom:latitude": -23.009712,
-    "geom:longitude": -47.138611,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159289653
@@ -150,17 +150,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102534599,
-      102191577,
-      85633009,
-      102061235,
-      404566253,
-      101956069,
-      1511777411,
-      85682041
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641344092,
     "wof:depicts": [
       1159287793,
@@ -169,39 +165,25 @@
       1159293593,
       102534599
     ],
-    "wof:geomhash": "f315d03ef2956f59a86b1d462e3b26ba",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762693777,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762693777,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102534599,
-        "continent_id": 102191577,
-        "country_id": 85633009,
-        "county_id": 102061235,
-        "custom_id": 1762693777,
-        "localadmin_id": 404566253,
-        "locality_id": 101956069,
-        "macroregion_id": 1511777411,
-        "neighbourhood_id": -1,
-        "object_id": 1762693777,
-        "region_id": 85682041
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762693777,
-    "wof:lastmodified": 1787988198,
+    "wof:lastmodified": 1798577120,
     "wof:name": "postcard: TransBrasil, Boeing 707-341C, São Paulo Viracopos Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -213,10 +195,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -47.138611,
-    -23.009712,
-    -47.138611,
-    -23.009712
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-47.138611,-23.009712]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

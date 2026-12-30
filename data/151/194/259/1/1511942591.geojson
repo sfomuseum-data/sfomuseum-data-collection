@@ -10,9 +10,9 @@
     "edtf:date": "1920~",
     "edtf:inception": "1920~",
     "geom:area": 0,
-    "geom:bbox": "-122.474213,37.840428,-122.474213,37.840428",
-    "geom:latitude": 37.840427966191,
-    "geom:longitude": -122.47421264648,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "geotag:depictions": [
       1527855745
     ],
@@ -98,43 +98,43 @@
     "sfomuseum:subcategory": "Print, Photograph",
     "src:geom": "sfomuseum#geotagged",
     "wof:belongsto": [
-      1511214209,
       102527513,
       102191575,
       85633793,
-      1511213367,
       85922583,
       102087579,
-      1511214277,
-      1511214207,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1579906666,
-    "wof:geomhash": "daa45e48af865af83356e1d674869911",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213367,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214209,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511942591,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511942591,
-        "region_id": 85688637,
-        "venue_id": 1511942591,
-        "wing_id": 1511214207
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511942591,
-    "wof:lastmodified": 1758754112,
+    "wof:lastmodified": 1798577110,
     "wof:name": "photograph: San Francisco Bay Area aerial, Sausalito and Mount Tamalpais",
-    "wof:parent_id": 1511942591,
+    "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
     "wof:placetype_alt": [
       "object"
@@ -145,10 +145,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.47421264648,
-    37.840427966191,
-    -122.47421264648,
-    37.840427966191
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.47421264648,37.840427966191]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

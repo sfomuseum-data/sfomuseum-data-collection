@@ -10,9 +10,9 @@
     "edtf:date": "2003",
     "edtf:inception": "2003",
     "geom:area": 0,
-    "geom:bbox": "-87.745903,41.787532,-87.745903,41.787532",
-    "geom:latitude": 41.787532,
-    "geom:longitude": -87.745903,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "isbn:number": "1893121186 (pbk.), 9781893121188 (pbk.)",
     "iso:country": "US",
     "millsfield:airport_id": [
@@ -61,58 +61,41 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      958036681,
-      102531205,
-      102084317,
-      404496273,
-      85940195,
-      1024497015,
-      85688697
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
       "ia:id": "chicagosmidwayai0000lync",
       "isbn:number": "1893121186 (pbk.), 9781893121188 (pbk.)"
     },
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1618962228,
     "wof:depicts": [
       102531205
     ],
-    "wof:geomhash": "421168bde9ebe6bcb5a14dd3fba13979",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511924773,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511924773,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "borough_id": 958036681,
-        "campus_id": 102531205,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102084317,
-        "custom_id": 1511924773,
-        "localadmin_id": 404496273,
-        "locality_id": 85940195,
-        "neighbourhood_id": 1024497015,
-        "object_id": 1511924773,
-        "region_id": 85688697
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511924773,
-    "wof:lastmodified": 1716579575,
+    "wof:lastmodified": 1798577104,
     "wof:name": "Chicago's Midway Airport: the first seventy-five years",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -125,10 +108,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -87.745903,
-    41.787532,
-    -87.745903,
-    41.787532
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[[-87.745903,41.787532]],"type":"MultiPoint"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

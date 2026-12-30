@@ -9,9 +9,9 @@
     "edtf:cessation": "199X",
     "edtf:inception": "199X",
     "geom:area": 0,
-    "geom:bbox": "-122.370943,37.617990,-122.370943,37.617990",
-    "geom:latitude": 37.61799,
-    "geom:longitude": -122.370943,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:airport_id": [
       102527513
@@ -57,7 +57,7 @@
       ]
     },
     "millsfield:images_texts": [
-      "A San Francisco Airport Commission Exhibition\nSan Francisco International Airport\nBuilding For Air Travel\nArchitecture and Design for Commercial Aviation\nAIRPOR\nPetured at center: Skidmore, Owings \u0026 Merrill, Del Campo \u0026 Mara, Michael Walis \u0026 Associates, Joint Venture Architecte Model of tbe New International Terminal for San\nFrancisco International Airport, 1993.2000. Photographs clockwise froes upper left: Edero Saarinen, architect Trans World Airlines Terminal, John F. Kennedy International\nAirport, New York, 1956-62, 1970. Ezra Stoller, pbotograpber; Voe Gerkan, Marg \u0026 Partners, architecte Hambarg International Airport, 198694 Michael Wortmann\nphotographer, courtesy of Von Gerkan, Marg \u0026 Parters, Murphy/Jahn Architects. Helmut Jahn of Murply/lahs Architecte Terminal 1 at O Hare International Airport, 1988.\nHans Ege, photographer, courtesy of Murphy/Jahn Architects; Pier Luigi Nervi, architect. Hangar at the Air Force Base at Orvieto, Italy, 1945. Froen Moderne Bauformen (1939)\nOrganized by The Art Institute of Chicago\nMajor support for this exhibitice was provided be the National Endowment for the Hur\nex. Addidceal fusding was provided by Lafan German Airlines, Unted Airlines, and the\nRenefactors of Archicacture at The Art Institute of Chicand\nOn View Now\nIn the International Terminal\nNorth Connector Gallery\nLocated on the Upper\nLevel between Boarding\nArea D and Boarding\nArea F"
+      "A San Francisco Airport Commission Exhibition\nSan Francisco International Airport\nBuilding For Air Travel\nArchitecture and Design for Commercial Aviation\nAIRPOR\nPetured at center: Skidmore, Owings & Merrill, Del Campo & Mara, Michael Walis & Associates, Joint Venture Architecte Model of tbe New International Terminal for San\nFrancisco International Airport, 1993.2000. Photographs clockwise froes upper left: Edero Saarinen, architect Trans World Airlines Terminal, John F. Kennedy International\nAirport, New York, 1956-62, 1970. Ezra Stoller, pbotograpber; Voe Gerkan, Marg & Partners, architecte Hambarg International Airport, 198694 Michael Wortmann\nphotographer, courtesy of Von Gerkan, Marg & Parters, Murphy/Jahn Architects. Helmut Jahn of Murply/lahs Architecte Terminal 1 at O Hare International Airport, 1988.\nHans Ege, photographer, courtesy of Murphy/Jahn Architects; Pier Luigi Nervi, architect. Hangar at the Air Force Base at Orvieto, Italy, 1945. Froen Moderne Bauformen (1939)\nOrganized by The Art Institute of Chicago\nMajor support for this exhibitice was provided be the National Endowment for the Hur\nex. Addidceal fusding was provided by Lafan German Airlines, Unted Airlines, and the\nRenefactors of Archicacture at The Art Institute of Chicand\nOn View Now\nIn the International Terminal\nNorth Connector Gallery\nLocated on the Upper\nLevel between Boarding\nArea D and Boarding\nArea F"
     ],
     "millsfield:images_texts_ids": [
       1779445871
@@ -98,55 +98,36 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
       554784711,
-      102085387
+      1729828959
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1652428376,
     "wof:depicts": [
       102527513
     ],
-    "wof:geomhash": "bf40c3bc435019ba74db5659992d9e04",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1779445219,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1779445219,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102087579,
-        "custom_id": 1779445219,
-        "locality_id": 85922583,
-        "object_id": 1779445219,
         "postalcode_id": 554784711,
-        "region_id": 85688637
-      },
-      {
-        "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102085387,
-        "custom_id": 1779445219,
-        "object_id": 1779445219,
         "region_id": 85688637
       }
     ],
     "wof:id": 1779445219,
-    "wof:lastmodified": 1787988208,
+    "wof:lastmodified": 1798577129,
     "wof:name": "exhibition poster: San Francisco Airport Commission, Building for Air Travel",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -158,10 +139,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.370943,
-    37.61799,
-    -122.370943,
-    37.61799
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.370943,37.61799]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

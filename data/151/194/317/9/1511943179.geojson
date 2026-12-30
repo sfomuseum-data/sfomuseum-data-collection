@@ -10,9 +10,9 @@
     "edtf:date": "1993",
     "edtf:inception": "1993",
     "geom:area": 0,
-    "geom:bbox": "-74.177526,40.643286,-73.787845,40.774956",
-    "geom:latitude": 40.70316166666667,
-    "geom:longitude": -73.94704966666667,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:airport_id": [
       102534365,
@@ -78,7 +78,7 @@
       ]
     },
     "millsfield:images_texts": [
-      "KENNEDY INTERNATIONAL/LaGUARDIA/NEWARK INTERNATIONAL\nAIRPORT\nJULY 15-SEPTEMBER 15, 1993\nFLIGHT GUITE\nTHE PORT AUTHORTTY\nOFNY \u0026 NU\ninformation\nFLIGHT\nO CHANNEL\nOPERATO AY METRO-VISION OR NONTH AMERIC\n1-800 333-1437\nSUBSCRIBE NOW!\n$7.50/YEAR SEE INSIDE\nBACK COVER"
+      "KENNEDY INTERNATIONAL/LaGUARDIA/NEWARK INTERNATIONAL\nAIRPORT\nJULY 15-SEPTEMBER 15, 1993\nFLIGHT GUITE\nTHE PORT AUTHORTTY\nOFNY & NU\ninformation\nFLIGHT\nO CHANNEL\nOPERATO AY METRO-VISION OR NONTH AMERIC\n1-800 333-1437\nSUBSCRIBE NOW!\n$7.50/YEAR SEE INSIDE\nBACK COVER"
     ],
     "millsfield:images_texts_ids": [
       1527849845
@@ -127,24 +127,14 @@
       85922583,
       102087579,
       85688637,
-      421205767,
-      102534365,
-      102082377,
-      85977539,
-      907131691,
-      85688543,
-      102526001,
-      907131689,
-      102530049,
-      102085043,
-      404478049,
-      85975279,
-      85873011,
-      85688607,
       1159162825,
-      1159160869
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1579906677,
     "wof:depicts": [
@@ -152,62 +142,25 @@
       102526001,
       102530049
     ],
-    "wof:geomhash": "91c99914cd9985bb766522f9ef4f9028",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "borough_id": 421205767,
-        "campus_id": 102534365,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102082377,
-        "custom_id": 1511943179,
-        "locality_id": 85977539,
-        "neighbourhood_id": 907131691,
-        "object_id": 1511943179,
-        "region_id": 85688543
-      },
-      {
-        "borough_id": 421205767,
-        "campus_id": 102526001,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102082377,
-        "custom_id": 1511943179,
-        "locality_id": 85977539,
-        "neighbourhood_id": 907131689,
-        "object_id": 1511943179,
-        "region_id": 85688543
-      },
-      {
-        "campus_id": 102530049,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102085043,
-        "custom_id": 1511943179,
-        "localadmin_id": 404478049,
-        "locality_id": 85975279,
-        "neighbourhood_id": 85873011,
-        "object_id": 1511943179,
-        "region_id": 85688607
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511943179,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511943179,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511943179,
-    "wof:lastmodified": 1787988185,
+    "wof:lastmodified": 1798577110,
     "wof:name": "timetable: Port Authority of New York and New Jersey (Kennedy, La Guardia, Newark Airports)",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -220,10 +173,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -74.177526,
-    40.643286,
-    -73.787845,
-    40.774956
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-73.787845,40.643286],[-73.875778,40.774956],[-74.177526,40.691243]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

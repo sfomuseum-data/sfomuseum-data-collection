@@ -9,9 +9,9 @@
     "edtf:cessation": "1998",
     "edtf:inception": "1998",
     "geom:area": 0,
-    "geom:bbox": "-0.450443,51.470087,-0.450443,51.470087",
-    "geom:latitude": 51.470087,
-    "geom:longitude": -0.450443,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "GB",
     "millsfield:aircraft_id": [
       1159289859
@@ -120,17 +120,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      1158857261,
-      102556703,
-      102191581,
-      85633159,
-      101750367,
-      404227469,
-      85788065,
-      1360698645
+      1729828959,
+      554784711
     ],
-    "wof:country": "GB",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1642729348,
     "wof:depicts": [
       102556703,
@@ -140,38 +136,25 @@
       1159287729,
       1159284021
     ],
-    "wof:geomhash": "1e8fbd1d699e730680b89d5d71967754",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762828277,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762828277,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "borough_id": 1158857261,
-        "campus_id": 102556703,
-        "continent_id": 102191581,
-        "country_id": 85633159,
-        "custom_id": 1762828277,
-        "locality_id": 101750367,
-        "macroregion_id": 404227469,
-        "neighbourhood_id": 85788065,
-        "object_id": 1762828277,
-        "region_id": 1360698645
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762828277,
-    "wof:lastmodified": 1787988200,
+    "wof:lastmodified": 1798577122,
     "wof:name": "slide: British Airways, Boeing 737-400, London Heathrow Airport (LHR)",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -183,10 +166,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -0.450443,
-    51.470087,
-    -0.450443,
-    51.470087
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-0.450443,51.470087]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

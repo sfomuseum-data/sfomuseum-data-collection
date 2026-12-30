@@ -9,9 +9,9 @@
     "edtf:cessation": "1966",
     "edtf:inception": "1966",
     "geom:area": 0,
-    "geom:bbox": "-82.885217,39.999443,-82.885217,39.999443",
-    "geom:latitude": 39.999443,
-    "geom:longitude": -82.885217,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:aircraft_id": [
       1159290417
@@ -99,7 +99,7 @@
     },
     "millsfield:images_texts": [
       "PORT COLUMBUS\nLANE",
-      "COLUMBUS, OHIO\nOne of the most modern airports in the country,\nPort Columbus was dedicated September 21, 1958.\nIt was built at a cost of 14 million\ndollars.\nOhio\nNi Love,\nEWAR\n- JAN II\n(Plasictrome or\nшем, here\nby Smiling Scot, Columbus\nyou'll land taken.\n10 weeks. Just stippe\nto see if there was\nanother letter from\nBoston\nPublished\nyou, there was: I\nwist o could make\nthe days go paster.\nLove / are\nP27927\nLINCOLN\nUNITED\nPOST\nCARD\nJulie Johnon\n2590\u003e Dak It Cept 19\nLamita, Calipornia."
+      "COLUMBUS, OHIO\nOne of the most modern airports in the country,\nPort Columbus was dedicated September 21, 1958.\nIt was built at a cost of 14 million\ndollars.\nOhio\nNi Love,\nEWAR\n- JAN II\n(Plasictrome or\nшем, here\nby Smiling Scot, Columbus\nyou'll land taken.\n10 weeks. Just stippe\nto see if there was\nanother letter from\nBoston\nPublished\nyou, there was: I\nwist o could make\nthe days go paster.\nLove / are\nP27927\nLINCOLN\nUNITED\nPOST\nCARD\nJulie Johnon\n2590> Dak It Cept 19\nLamita, Calipornia."
     ],
     "millsfield:images_texts_ids": [
       1762710663,
@@ -145,13 +145,11 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102532255,
-      102080969,
-      404524625,
-      101712381,
-      85870311,
-      85688485
+      1729828959,
+      554784711
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1641343652,
@@ -159,38 +157,25 @@
       102532255,
       1159290417
     ],
-    "wof:geomhash": "9cc26360257a3497c19753590252ea67",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762692387,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762692387,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102532255,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102080969,
-        "custom_id": 1762692387,
-        "localadmin_id": 404524625,
-        "locality_id": 101712381,
-        "neighbourhood_id": 85870311,
-        "object_id": 1762692387,
-        "region_id": 85688485
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762692387,
-    "wof:lastmodified": 1787988197,
+    "wof:lastmodified": 1798577120,
     "wof:name": "postcard: Columbus Airport, Douglas DC-3",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -202,10 +187,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -82.885217,
-    39.999443,
-    -82.885217,
-    39.999443
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-82.885217,39.999443]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

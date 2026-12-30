@@ -10,9 +10,9 @@
     "edtf:date": "1987",
     "edtf:inception": "1987",
     "geom:area": 0,
-    "geom:bbox": "7.127735,50.874056,7.127735,50.874056",
-    "geom:latitude": 50.874056,
-    "geom:longitude": 7.127735,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:airport_id": [
       102549127
@@ -113,52 +113,37 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      102549127,
-      102191581,
-      85633111,
-      102063715,
-      101752771,
-      404227541,
-      85682513
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906677,
     "wof:depicts": [
       102549127
     ],
-    "wof:geomhash": "784ef934129401c7cfbfa82948760971",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511943101,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511943101,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102549127,
-        "continent_id": 102191581,
-        "country_id": 85633111,
-        "county_id": 102063715,
-        "custom_id": 1511943101,
-        "locality_id": 101752771,
-        "macrocounty_id": 404227541,
-        "object_id": 1511943101,
-        "region_id": 85682513
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511943101,
-    "wof:lastmodified": 1787988185,
+    "wof:lastmodified": 1798577110,
     "wof:name": "timetable: Cologne Bonn Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -171,10 +156,10 @@
     "wof:tags": []
   },
   "bbox": [
-    7.127735,
-    50.874056,
-    7.127735,
-    50.874056
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[7.127735,50.874056]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

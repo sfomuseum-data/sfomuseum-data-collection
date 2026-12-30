@@ -9,9 +9,9 @@
     "edtf:cessation": "193X",
     "edtf:inception": "193X",
     "geom:area": 0,
-    "geom:bbox": "-0.117222,51.356389,-0.117222,51.356389",
-    "geom:latitude": 51.356389,
-    "geom:longitude": -0.117222,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "GB",
     "millsfield:airline_id": [
       1159284521
@@ -145,52 +145,38 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      1158857301,
-      1360695647,
-      102191581,
-      85633159,
-      101750367,
-      404227469
+      1729828959,
+      554784711
     ],
-    "wof:country": "GB",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641344427,
     "wof:depicts": [
       1360695647,
       1159288361,
       1159284521
     ],
-    "wof:geomhash": "51df6a4ec5c46a670254f37557ae536f",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762694795,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762694795,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "borough_id": 1158857301,
-        "campus_id": 1360695647,
-        "continent_id": 102191581,
-        "country_id": 85633159,
-        "custom_id": 1762694795,
-        "locality_id": 101750367,
-        "macroregion_id": 404227469,
-        "object_id": 1762694795,
-        "region_id": -1
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762694795,
-    "wof:lastmodified": 1787988198,
+    "wof:lastmodified": 1798577121,
     "wof:name": "postcard: Imperial Airways, Handley Page H.P.45, Croydon airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -202,10 +188,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -0.117222,
-    51.356389,
-    -0.117222,
-    51.356389
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-0.117222,51.356389]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -10,9 +10,9 @@
     "edtf:date": "1991",
     "edtf:inception": "1991",
     "geom:area": 0,
-    "geom:bbox": "-74.177526,40.691243,-0.450443,51.470087",
-    "geom:latitude": 46.080664999999996,
-    "geom:longitude": -37.313984500000004,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XZ",
     "millsfield:airline_id": [
       1159285413,
@@ -129,24 +129,14 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      1158857261,
-      102556703,
-      102191581,
-      85633159,
-      101750367,
-      404227469,
-      85788065,
-      1360698645,
-      102530049,
-      102085043,
-      404478049,
-      85975279,
-      85873011,
-      85688607
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XZ",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1579906681,
     "wof:depicts": [
       1159285417,
@@ -155,50 +145,25 @@
       102530049,
       1159285413
     ],
-    "wof:geomhash": "529ac11c99c5e186ade2943823483cc0",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511934679,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511934679,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "borough_id": 1158857261,
-        "campus_id": 102556703,
-        "continent_id": 102191581,
-        "country_id": 85633159,
-        "custom_id": 1511934679,
-        "locality_id": 101750367,
-        "macroregion_id": 404227469,
-        "neighbourhood_id": 85788065,
-        "object_id": 1511934679,
-        "region_id": 1360698645
-      },
-      {
-        "campus_id": 102530049,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102085043,
-        "custom_id": 1511934679,
-        "localadmin_id": 404478049,
-        "locality_id": 85975279,
-        "neighbourhood_id": 85873011,
-        "object_id": 1511934679,
-        "region_id": 85688607
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511934679,
-    "wof:lastmodified": 1758613189,
+    "wof:lastmodified": 1798577107,
     "wof:name": "timetable: United Airlines",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -211,10 +176,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -74.177526,
-    40.691243,
-    -0.450443,
-    51.470087
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"coordinates":[[-0.450443,51.470087],[-74.177526,40.691243]],"type":"MultiPoint"}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

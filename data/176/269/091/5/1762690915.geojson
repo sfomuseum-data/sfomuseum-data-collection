@@ -9,9 +9,9 @@
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
     "geom:area": 0,
-    "geom:bbox": "26.082403,44.571102,26.082403,44.571102",
-    "geom:latitude": 44.571102,
-    "geom:longitude": 26.082403,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "millsfield:aircraft_id": [
       1159289519,
@@ -144,14 +144,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869,
-      102559229,
-      102191581,
-      85633745,
-      101753935,
-      85687611
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641343182,
     "wof:depicts": [
       102559229,
@@ -160,35 +159,25 @@
       1159285279,
       1159289519
     ],
-    "wof:geomhash": "85418780fb5f4fb0091445b7f64eb4cf",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762690915,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762690915,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102559229,
-        "continent_id": 102191581,
-        "country_id": 85633745,
-        "custom_id": 1762690915,
-        "locality_id": 101753935,
-        "object_id": 1762690915,
-        "region_id": 85687611
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762690915,
-    "wof:lastmodified": 1787988197,
+    "wof:lastmodified": 1798577119,
     "wof:name": "postcard: TAROM (Romanian Air Transport), BAC One-Eleven, Bucharest Airport",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -200,10 +189,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    26.082403,
-    44.571102,
-    26.082403,
-    44.571102
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[26.082403,44.571102]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

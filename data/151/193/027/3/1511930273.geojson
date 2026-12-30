@@ -10,9 +10,9 @@
     "edtf:date": "1980~",
     "edtf:inception": "1980~",
     "geom:area": 0,
-    "geom:bbox": "-118.148993,33.814039,-87.894364,41.983038",
-    "geom:latitude": 37.8985385,
-    "geom:longitude": -103.02167850000001,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "millsfield:airline_id": [
       1159284579
@@ -127,19 +127,13 @@
       102087579,
       85688637,
       1159162825,
-      1159160869,
-      958020405,
-      102533631,
-      102084317,
-      404496273,
-      85940195,
-      1024608977,
-      85688697,
-      102528985,
-      102086957,
-      85923525
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1579906674,
     "wof:depicts": [
@@ -148,50 +142,25 @@
       102533631,
       1159284579
     ],
-    "wof:geomhash": "a34407f64fba703cfbc0f274ac095bad",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "borough_id": 958020405,
-        "campus_id": 102533631,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102084317,
-        "custom_id": 1511930273,
-        "localadmin_id": 404496273,
-        "locality_id": 85940195,
-        "neighbourhood_id": 1024608977,
-        "object_id": 1511930273,
-        "region_id": 85688697
-      },
-      {
-        "campus_id": 102528985,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102086957,
-        "custom_id": 1511930273,
-        "locality_id": 85923525,
-        "neighbourhood_id": -1,
-        "object_id": 1511930273,
-        "region_id": 85688637
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1511930273,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511930273,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1511930273,
-    "wof:lastmodified": 1787988180,
+    "wof:lastmodified": 1798577106,
     "wof:name": "brochure: Jet America, Chicago - Long Beach",
     "wof:parent_id": 1159162825,
     "wof:placetype": "custom",
@@ -204,10 +173,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -118.148993,
-    33.814039,
-    -87.894364,
-    41.983038
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-87.894364,41.983038],[-118.148993,33.814039]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }
